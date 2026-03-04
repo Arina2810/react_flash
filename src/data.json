@@ -1,0 +1,61 @@
+[
+    {
+        "id": 1,
+        "front": "apple",
+        "back": "яблоко"
+    },
+    {
+        "id": 2,
+        "front": "blue",
+        "back": "голубой"
+    },
+
+    {
+        "id": 3,
+        "front": "grape",
+        "back": "виноград"
+    },
+    {
+        "id": 4,
+        "front": "purple",
+        "back": "фиолетовый"
+    },
+
+    {
+        "id": 5,
+        "front": "orange",
+        "back": "апельсин"
+    },
+    {
+        "id": 6,
+        "front": "yellow",
+        "back": "желтый"
+    },
+    {
+        "id": 7,
+        "front": "banana",
+        "back": "банан"
+    },
+    {
+        "id": 8,
+        "front": "black",
+        "back": "черный"
+    },
+
+    {
+        "id": 9,
+        "front": "lemon",
+        "back": "лимон"
+    },
+    {
+        "id": 10,
+        "front": "green",
+        "back": "зеленый"
+    }
+
+    
+]
+
+
+
+
